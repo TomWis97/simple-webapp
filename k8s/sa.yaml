@@ -1,0 +1,8 @@
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: simple-webapp
+  annotations:
+    # Legacy seccomp annotation for very old clusters (kept harmlessly)
+    seccomp.security.alpha.kubernetes.io/pod: runtime/default
